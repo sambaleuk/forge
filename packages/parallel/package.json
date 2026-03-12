@@ -1,0 +1,26 @@
+{
+  "name": "@forge/parallel",
+  "version": "0.1.0",
+  "type": "module",
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "scripts": {
+    "build": "tsc",
+    "dev": "tsc --watch"
+  },
+  "dependencies": {
+    "@forge/core": "*",
+    "@forge/loop": "*"
+  },
+  "description": "Parallel multi-agent dispatch with git worktree isolation and merge coordination",
+  "files": ["dist", "README.md"],
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/birahimmbow/forge.git",
+    "directory": "packages/parallel"
+  },
+  "devDependencies": {
+    "typescript": "^5.7.0"
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "name": "@forge/trace",
+  "version": "0.1.0",
+  "type": "module",
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "exports": {
+    ".": {
+      "import": "./dist/index.js",
+      "types": "./dist/index.d.ts"
+    }
+  },
+  "scripts": {
+    "build": "tsc",
+    "dev": "tsc --watch"
+  },
+  "dependencies": {
+    "@forge/core": "*",
+    "ulid": "^2.3.0"
+  },
+  "description": "Build traceability: moments, actors, RETEX, handoffs, denoising",
+  "files": ["dist", "README.md"],
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/birahimmbow/forge.git",
+    "directory": "packages/trace"
+  },
+  "devDependencies": {
+    "typescript": "^5.7.0"
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "name": "@forge/core",
+  "version": "0.1.0",
+  "description": "Core types, plugin system, config loader, and pipeline executor",
+  "type": "module",
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "exports": {
+    ".": {
+      "import": "./dist/index.js",
+      "types": "./dist/index.d.ts"
+    }
+  },
+  "scripts": {
+    "build": "tsc -p tsconfig.json"
+  },
+  "dependencies": {
+    "yaml": "^2.6.0"
+  },
+  "files": ["dist", "README.md"],
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/birahimmbow/forge.git",
+    "directory": "packages/core"
+  }
+}

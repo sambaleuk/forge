@@ -1,0 +1,34 @@
+{
+  "name": "@forge/mcp-server",
+  "version": "0.1.0",
+  "type": "module",
+  "bin": {
+    "forge-mcp": "./bin/forge-mcp.js"
+  },
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "scripts": {
+    "build": "tsc",
+    "dev": "tsc --watch"
+  },
+  "dependencies": {
+    "@forge/core": "*",
+    "@forge/contracts": "*",
+    "@forge/loop": "*",
+    "@forge/trace": "*",
+    "@forge/parallel": "*",
+    "@modelcontextprotocol/sdk": "^1.27.0",
+    "yaml": "^2.6.0"
+  },
+  "description": "MCP protocol server for Forge — IDE integration with Claude Code, Cursor, etc.",
+  "files": ["dist", "bin", "README.md"],
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/birahimmbow/forge.git",
+    "directory": "packages/mcp-server"
+  },
+  "devDependencies": {
+    "typescript": "^5.7.0"
+  }
+}

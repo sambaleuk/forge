@@ -1,0 +1,28 @@
+{
+  "name": "@forge/contracts",
+  "version": "0.1.0",
+  "description": "Contract validation: model parser, state machine, drift detection, test generation",
+  "type": "module",
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "exports": {
+    ".": {
+      "import": "./dist/index.js",
+      "types": "./dist/index.d.ts"
+    }
+  },
+  "scripts": {
+    "build": "tsc -p tsconfig.json"
+  },
+  "dependencies": {
+    "@forge/core": "*",
+    "yaml": "^2.6.0"
+  },
+  "files": ["dist", "README.md"],
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/birahimmbow/forge.git",
+    "directory": "packages/contracts"
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "files": [],
+  "references": [
+    { "path": "packages/core" },
+    { "path": "packages/contracts" },
+    { "path": "packages/loop" },
+    { "path": "packages/trace" },
+    { "path": "packages/parallel" },
+    { "path": "packages/cli" },
+    { "path": "packages/mcp-server" }
+  ]
+}

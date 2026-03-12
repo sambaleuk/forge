@@ -1,0 +1,33 @@
+{
+  "name": "@forge/loop",
+  "version": "0.1.0",
+  "type": "module",
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "exports": {
+    ".": {
+      "import": "./dist/index.js",
+      "types": "./dist/index.d.ts"
+    }
+  },
+  "scripts": {
+    "build": "tsc",
+    "dev": "tsc --watch"
+  },
+  "dependencies": {
+    "@forge/core": "*",
+    "@forge/contracts": "*",
+    "yaml": "^2.6.0"
+  },
+  "description": "Iteration engine, agent runner, prompt builder, story selector",
+  "files": ["dist", "README.md"],
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/birahimmbow/forge.git",
+    "directory": "packages/loop"
+  },
+  "devDependencies": {
+    "typescript": "^5.7.0"
+  }
+}

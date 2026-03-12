@@ -1,0 +1,33 @@
+{
+  "name": "@forge/cli",
+  "version": "0.1.0",
+  "type": "module",
+  "bin": {
+    "forge": "./bin/forge.js"
+  },
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "scripts": {
+    "build": "tsc",
+    "dev": "tsc --watch"
+  },
+  "dependencies": {
+    "@forge/core": "*",
+    "@forge/contracts": "*",
+    "@forge/loop": "*",
+    "@forge/trace": "*",
+    "@forge/parallel": "*",
+    "yaml": "^2.6.0"
+  },
+  "description": "CLI for Forge — contract-driven agent orchestration",
+  "files": ["dist", "bin", "README.md"],
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/birahimmbow/forge.git",
+    "directory": "packages/cli"
+  },
+  "devDependencies": {
+    "typescript": "^5.7.0"
+  }
+}
